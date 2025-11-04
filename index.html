@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>给最爱的你 ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      background: linear-gradient(135deg, #ffe6e6, #f0f8ff);
+      color: #333;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 30px;
+    }
+
+    h1 {
+      font-size: 28px;
+      color: #e75480;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .message {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      font-size: 18px;
+      line-height: 1.7;
+      padding: 0 20px;
+      color: #555;
+    }
+
+    .photo-container {
+      width: 90%;
+      max-width: 400px;
+      height: 400px;
+      margin: 0 auto 30px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(231, 84, 128, 0.3);
+      background-color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #love-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .music-note {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .youtube-audio {
+      position: absolute;
+      top: -9999px;
+      left: -9999px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>致我最爱的你 ❤️</h1>
+
+  <div class="message">
+    <p>我们一起好好学习，</p>
+    <p>我希望我们一直好好滴，</p>
+    <p>我也喜欢你每天对我笑 😊</p>
+  </div>
+
+  <!-- 使用相对路径：假设 love.html 和 gao.jpg 在同一个文件夹（D:\love\） -->
+  <div class="photo-container">
+    <img id="love-photo" src="gao.jpg" alt="我的宝贝">
+  </div>
+
+  <p class="music-note">🎵 背景音乐：Taylor Swift - Love Story</p>
+
+  <!-- 静音自动播放 Love Story -->
+  <iframe 
+    class="youtube-audio"
+    src="https://www.youtube.com/embed/8dJyRm2jJ-U?autoplay=1&loop=1&playlist=8dJyRm2jJ-U&mute=1&controls=0"
+    allow="autoplay"
+    frameborder="0">
+  </iframe>
+
+</body>
+</html>
